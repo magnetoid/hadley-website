@@ -12,7 +12,7 @@ import time
 
 RECIPIENT = 'jgunn@hadleyconsulting.global'
 ORIGINS = {'https://www.hadleyconsulting.global', 'https://hadleyconsulting.global'}
-AREAS = {'Management Consulting', 'Public & Corporate Affairs', 'Strategic Business Development', 'Project & Transaction Advisory', 'Defence & Security', 'General Enquiry'}
+AREAS = {'Management Consulting', 'Public & Corporate Affairs', 'Strategic Business Development', 'Project & Transaction Advisory', 'Security', 'General Enquiry'}
 lock = Lock()
 requests = OrderedDict()
 
